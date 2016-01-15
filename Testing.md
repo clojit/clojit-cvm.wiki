@@ -1,6 +1,6 @@
 We use Travis CI to automatically test the compiler and the VM.
 
-**Current status:** ![](https://travis-ci.org/clojit/clojit-cvm.svg?branch=master)
+**Current status:** [![Build Status](https://travis-ci.org/clojit/clojit-cvm.svg?branch=master)](https://travis-ci.org/clojit/clojit-cvm)
 
 # How do we test?
 
