@@ -2,7 +2,7 @@ We use Travis CI to automatically test the compiler and the VM.
 
 **Current status:** [![Build Status](https://travis-ci.org/clojit/clojit-cvm.svg?branch=master)](https://travis-ci.org/clojit/clojit-cvm)
 
-[Status Report](https://clojit.github.io/clojit-cvm/)
+[Status Report](https://clojit.github.io/clojit-tests/)
 
 # How do we test?
 
