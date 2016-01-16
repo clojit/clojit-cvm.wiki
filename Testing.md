@@ -32,6 +32,8 @@ The `-i` option provides more debug output (and actually shows the console outpu
 
 We use Travis CI to automatically run our test cases for each commit. The build status is shown on top of this page (along with a link to the status report).
 
+[Travis page](https://travis-ci.org/clojit/clojit-cvm)
+
 ## Structure
 
 As we use different repositories for our test cases and for our compiler and the VM, the setup is a bit messy:
