@@ -18,6 +18,10 @@ Change the wokring directory:
 
 `cd clojit-tests`
 
+Get a recent version of the compiler and the VM (was integrated into the JavaCode, but removed in order to test travis. May be added to the java code again):
+
+`./setup.sh`
+
 Use the gradlew-script to run the tests:
 
 `./gradlew test -i`
@@ -26,4 +30,11 @@ The `-i` option provides more debug output (and actually shows the console outpu
 
 # Travis CI
 
-- TODO
+We use Travis CI to automatically run our test cases for each commit. The build status is shown on top of this page (along with a link to the status report).
+
+## Structure
+
+As we use different repositories for our test cases and for our compiler and the VM, the setup is a bit messy:
+
+* The travis config (and a basic runscript) are located in the clojit-cvm repository. The runscript fetches the test suite from the clojit-tests repository, sets up the clojit compiler (from clojit-c) and the VM (from clojit-cvm) and runs the test suite. The runscript then pushes the results to the clojit-tests repository (branch: gh-pages).
+* The test suite is located in the clojit-tests repository and contains everything needed to execute the tests.
